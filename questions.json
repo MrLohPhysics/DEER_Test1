@@ -1,0 +1,254 @@
+{
+  "title": "Escape the Particle Lab",
+  "lives": 5,
+  "par_seconds": 600,
+  "heart_points": 200,
+  "time_points_per_second": 3,
+  "completion_points": 500,
+  "rooms": [
+    {
+      "name": "Room 1: States of Matter",
+      "color": "#2b3a55",
+      "hint_item": "Notice Board",
+      "hint": "The PIN uses the six numbers you found, arranged from SMALLEST to LARGEST.",
+      "rule": "ascending",
+      "questions": [
+        {
+          "item": "Ice Block",
+          "type": "mcq",
+          "prompt": "In which state of matter are particles arranged in a regular pattern and only vibrate about fixed positions?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas",
+            "Plasma"
+          ],
+          "answer": 0,
+          "digit": 4,
+          "explanation": "In solids, strong forces hold particles in fixed positions; they only vibrate.",
+          "icon": "cube",
+          "color": "#aee6ff"
+        },
+        {
+          "item": "Heated Flask",
+          "type": "mcq",
+          "prompt": "What happens to the particles of a gas when it is heated?",
+          "options": [
+            "They get bigger",
+            "They move faster on average",
+            "They stop moving",
+            "They move closer together"
+          ],
+          "answer": 1,
+          "digit": 7,
+          "explanation": "Higher temperature means higher average kinetic energy, so particles move faster.",
+          "icon": "flask",
+          "color": "#ff7043"
+        },
+        {
+          "item": "Water Tank",
+          "type": "mcq",
+          "prompt": "Why can a liquid flow but not be easily compressed?",
+          "options": [
+            "Particles are far apart and move freely",
+            "Particles are close together but can slide past one another",
+            "Particles are fixed in position",
+            "Particles have no forces between them"
+          ],
+          "answer": 1,
+          "digit": 2,
+          "explanation": "Liquid particles are close (hard to compress) but not fixed (can flow).",
+          "icon": "tank",
+          "color": "#29b6f6"
+        },
+        {
+          "item": "Air Pump",
+          "type": "fill",
+          "prompt": "Gas pressure is caused by particles _____ with the walls of the container.",
+          "answers": [
+            "colliding",
+            "collide",
+            "collision",
+            "collisions",
+            "colliding with",
+            "hitting",
+            "hit",
+            "bouncing off",
+            "striking"
+          ],
+          "digit": 9,
+          "explanation": "Pressure comes from countless collisions of particles with the container walls.",
+          "icon": "pump",
+          "color": "#90a4ae"
+        },
+        {
+          "item": "Perfume Bottle",
+          "type": "fill",
+          "prompt": "The process where particles spread out from a region of high concentration to low concentration is called _____.",
+          "answers": [
+            "diffusion"
+          ],
+          "digit": 1,
+          "explanation": "Diffusion is the net movement of particles from high to low concentration.",
+          "icon": "bottle",
+          "color": "#ce93d8"
+        },
+        {
+          "item": "Candle",
+          "type": "fill",
+          "prompt": "The temperature at which a solid changes into a liquid is called the _____ point.",
+          "answers": [
+            "melting"
+          ],
+          "digit": 6,
+          "explanation": "At the melting point, particles gain enough energy to break out of fixed positions.",
+          "icon": "flame",
+          "color": "#f5ecd0"
+        }
+      ],
+      "hint_icon": "board",
+      "distractors": [
+        {
+          "item": "Server Rack",
+          "icon": "server",
+          "description": "A humming rack of servers. The lights blink at random. Nothing here for your escape."
+        },
+        {
+          "item": "Atom Hologram",
+          "icon": "atom",
+          "description": "A hologram of an atom, with electrons whizzing around the nucleus. Impressive, but it has no questions for you."
+        },
+        {
+          "item": "Lab Plant",
+          "icon": "plant",
+          "description": "A thriving lab plant. Someone clearly remembers to water it. Nothing useful here.",
+          "heal": 1
+        },
+        {
+          "item": "Microscope",
+          "icon": "microscope",
+          "description": "The slide is empty and the lens is dusty. Nothing to see here."
+        }
+      ]
+    },
+    {
+      "name": "Room 2: Changes of State",
+      "color": "#3b2f4a",
+      "hint_item": "Chalkboard",
+      "hint": "The PIN uses the six numbers you found, arranged from LARGEST to SMALLEST.",
+      "rule": "descending",
+      "questions": [
+        {
+          "item": "Chocolate Bar",
+          "type": "mcq",
+          "prompt": "What happens to the particles of a solid as it melts?",
+          "options": [
+            "They gain energy and move out of their fixed positions",
+            "They lose energy and move closer together",
+            "They stop vibrating",
+            "They disappear"
+          ],
+          "answer": 0,
+          "digit": 8,
+          "explanation": "Heating gives particles enough energy to break free of fixed positions.",
+          "icon": "cube",
+          "color": "#6d4c41"
+        },
+        {
+          "item": "Puddle",
+          "type": "fill",
+          "prompt": "Liquid changing into gas at the surface, at any temperature, is called _____.",
+          "answers": [
+            "evaporation",
+            "evaporating"
+          ],
+          "digit": 5,
+          "explanation": "Fast-moving surface particles escape from the liquid. Boiling, by contrast, happens throughout the liquid.",
+          "icon": "puddle",
+          "color": "#4fc3f7"
+        },
+        {
+          "item": "Boiling Pot",
+          "type": "mcq",
+          "prompt": "Why does the temperature stay constant while a liquid is boiling?",
+          "options": [
+            "Energy is used to overcome forces between particles, not to speed them up",
+            "No heat is being supplied",
+            "Particles lose all their energy",
+            "The thermometer stops working"
+          ],
+          "answer": 0,
+          "digit": 3,
+          "explanation": "The energy supplied breaks attractions between particles, so average kinetic energy stays the same.",
+          "icon": "pot",
+          "color": "#78909c"
+        },
+        {
+          "item": "Smoke Box",
+          "type": "fill",
+          "prompt": "The random zigzag motion of smoke particles, caused by collisions with fast-moving air particles, is called _____ motion.",
+          "answers": [
+            "brownian"
+          ],
+          "digit": 9,
+          "explanation": "Brownian motion is evidence that air particles are in constant random motion.",
+          "icon": "box",
+          "color": "#b0bec5"
+        },
+        {
+          "item": "Gas Cylinder",
+          "type": "mcq",
+          "prompt": "A gas is cooled at constant volume. What happens to its pressure?",
+          "options": [
+            "It increases",
+            "It decreases",
+            "It stays the same",
+            "It doubles"
+          ],
+          "answer": 1,
+          "digit": 2,
+          "explanation": "Slower particles hit the walls less often and with less force, so pressure falls.",
+          "icon": "cylinder",
+          "color": "#ef6c00"
+        },
+        {
+          "item": "Cold Mirror",
+          "type": "fill",
+          "prompt": "Gas changing into liquid when cooled is called _____.",
+          "answers": [
+            "condensation",
+            "condensing"
+          ],
+          "digit": 7,
+          "explanation": "Particles lose energy, slow down, and attract each other into a liquid.",
+          "icon": "mirror",
+          "color": "#b3e5fc"
+        }
+      ],
+      "hint_icon": "board",
+      "distractors": [
+        {
+          "item": "Control Terminal",
+          "icon": "monitor",
+          "description": "The screen flashes: ACCESS DENIED. It seems to want the door's PIN, not your curiosity."
+        },
+        {
+          "item": "Hydroponic Plant",
+          "icon": "plant",
+          "description": "Plants growing in nutrient water. Healthy, but unhelpful for escaping."
+        },
+        {
+          "item": "Rover Bot",
+          "icon": "robot",
+          "description": "A small robot sits dormant. Its battery is flat.",
+          "heal": 1
+        },
+        {
+          "item": "Molecule Model",
+          "icon": "atom",
+          "description": "A glowing model of a molecule. Nice to look at, but no clue here."
+        }
+      ]
+    }
+  ]
+}
